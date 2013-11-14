@@ -1,4 +1,6 @@
 # Internal structure
+(note: in this document we refer to the new names, as implemented in this branch: https://github.com/robotology/gazebo_yarp_plugins/tree/renaming )
+
 To understand the structure of gazebo_yarp_plugins, it is useful to understand what Gazebo plugins and Yarp device drivers are. 
 
 In a nutshell, Gazebo plugins are C++ classes that extends the functionalities of Gazebo simulator, while Yarp device drivers  are classes used in Yarp for abstracting the functionality of devices used in robots. 
