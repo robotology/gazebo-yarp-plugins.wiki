@@ -1,4 +1,4 @@
-# Internal structure
+# gazebo_yarp_plugins structure
 (note: in this document we refer to the new names, as implemented in this branch: https://github.com/robotology/gazebo_yarp_plugins/tree/renaming )
 
 To understand the structure of gazebo_yarp_plugins, it is useful to understand what Gazebo plugins and Yarp device drivers are. 
