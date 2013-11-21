@@ -189,3 +189,26 @@ yarpscope --xml FT_yarp_scope.xml
 Install iDynTree to do inverse dynamics and kinematics
 ---------------
 https://github.com/robotology/gazebo_yarp_plugins/wiki/Setup-iDynTree
+
+
+
+Troubleshooting
+=============
+- If the plugin does not compile complaning about an -fPIC option missing, check that you compiled yarp with shared library option enabled
+
+- If gazebo complains about not finding the libyarp, check if you exported the GAZEBO_PLUGIN_PATH in the same shell where you are launching gazebo
+
+- If gazebo complains about not finding coman model, maybe you forgot to compile the URDF and run the script provided in the URDF git repository (or to extract the files from the coman.tar.gz)
+
+- If you have problems with the Coman inside gazebo starting in strange positions, try
+```
+gazebo --pause yarp_gazebo.world
+```
+and check what is the startup configuration. The starting position can be changed inside the *.world file.
+
+- The coman starts with all the joints enabled and controlled by a PID to 0.
+  At the moment it is not so easy to change PID gains, we will implement this and other control modes soon.
+
+- Remember to start yarpserver in another shell, otherwise gazebo will run without a working coman interface (we will make gazebo crash in the next versions)
+
+
