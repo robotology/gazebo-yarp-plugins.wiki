@@ -28,6 +28,9 @@ So you should have something like this:
 
 Done.
 
+Starting the coman
+=================
+
 Run in a shell (don't forget this one!):
 ```
 yarpserver
