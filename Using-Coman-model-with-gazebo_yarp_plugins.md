@@ -21,9 +21,13 @@ Inside the cloned folder search for coman_gazebo/sdf folder.
 Copy all the folder contents to ~/.gazebo/models/coman_urdf/
 
 So you should have something like this:
+
 ~/.gazebo/models/coman_urdf/coman.sdf
+
 ~/.gazebo/models/coman_urdf/conf/...
+
 ~/.gazebo/models/coman_urdf/meshes/...
+
 ...
 
 Done.
