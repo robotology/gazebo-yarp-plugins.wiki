@@ -1,5 +1,6 @@
+<!--
 **Note: this documentation applies only to gazebo_yarp_plugins >= 0.2.0 (i.e. current development branch)**
-
+-->
 To expose sensors and actuators of your gazebo model as Yarp devices, you should before have a SDF model of your robots. 
 
 You can read more about how to create an SDF model (for example converting a URDF model) in [Gazebo documentation](http://gazebosim.org/wiki/Tutorials#Building_a_Robot_With_SDF).
@@ -36,14 +37,18 @@ Suppose that you want to set the initial configuration for iCub torso, you can w
 ```
   <plugin name="controlboard_torso" filename="libgazebo_yarp_controlboard.so">
         <yarpConfigurationFile>model://icub/conf/gazebo_icub_torso.ini</yarpConfigurationFile>
-<initialConfiguration></initialConfiguration>
+        <initialConfiguration>0.10 0.0 -0.10</initialConfiguration>
   </plugin> 
 ```
-Notice that the configuration is specified in Radians.
+Notice that the initial values are specified in Radians.
 
-
+<!--
 # Force Torque sensor
-In Yarp the 6-Axis Force Torque sensors are exposed using the [generic sensor interfaces for analog sensors](http://wiki.icub.org/yarpdoc/group__dev__iface__other.html).
+In Yarp the 6-Axis Force Torque sensors are exposed using the [generic sensor interfaces for analog sensors](http://wiki.icub.org/yarpdoc/group__dev__iface__other.html). 
 
 # Inertial Measurement Unit
 In Yarp the IMU sensors are exposed using [generic sensor interfaces for analog sensors](http://wiki.icub.org/yarpdoc/group__dev__iface__other.html).
+
+If you an existing IMU sensor in your SDF model (specified by a appropriate [sensor and imu tags](http://gazebosim.org/sdf/dev.html#imu299) you can add to it a gazebo_yarp_imu. 
+For example the IMU in iCub head is added as:
+-->
