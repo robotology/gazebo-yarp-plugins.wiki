@@ -16,8 +16,8 @@ The plugins/devices currently implemented are:
 | :-------------: |:-------------:| :-----:|
 | Control Board (encoder readings, motor control, ...)  | GazeboYarpControBoard | GazeboYarpControBoardDriver |
 | 6-axis Force Torque sensor| GazeboYarpForceTorque |  GazeboYarpForceTorqueDriver |
-| Inertial Measurement Unit | GazeboYarpIMU | * |
-*The IMU plugin temporarily expose directly the inertial yarp port without using a Yarp Device Driver.
+| Inertial Measurement Unit | GazeboYarpIMU | GazeboYarpIMUDriver |
+
 
 ## Using the plugins in Gazebo Models
 In Gazebo, the simulated models are described using the [SDF (simulation description format)](http://gazebosim.org/sdf.html), an XML based file format that can be produced easily from URDF files (the description format used in the ROS project). The plugins are included in the simulated model using the "plugin" tag, by specifying the name of the plugin shared object. Configuration of the plugin is provided trough the child element of the "plugin" tag, as in this example for the controlboard of the coman torso:
