@@ -8,7 +8,7 @@ We do not enforce the style (at least at the current stage) but we will probably
 
 More precisely, we try to use the WebKit coding style (see [WebKit page](http://www.webkit.org/coding/coding-style.html)).
 
-## Patches and feature contribution
+## Patches and features contribution
 The contribution follows the classical GitHub stages:
 * open an issue (so we can discuss the problem and possible solutions);
 * develop the changes;
