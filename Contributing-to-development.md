@@ -12,7 +12,7 @@ More precisely, we try to use the WebKit coding style (see [WebKit page](http://
 The contribution follows the classical GitHub stages:
 * open an issue (so we can discuss the problem and possible solutions);
 * develop the changes;
-* fork the project and submit the pull-request.
+* fork the project and submit the pull request.
 
 ## Repository structure and releases management.
 This part is mainly targeted to ''internal'' members.
