@@ -1,7 +1,7 @@
 This page is used as a starting point for contributing to the development of `gazebo_yarp_plugins`.
 
 ## Code style
-We try to adopt a consistent code style.
+We adopt a consistent code style.
 If you want to contribute to this project, we kindly ask you to conform to the code style guidelines.
 
 We do not enforce the style (at least at the current stage) but we will probably offer scripts to ease the process in the future.
