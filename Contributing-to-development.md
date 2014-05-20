@@ -24,7 +24,7 @@ The `master` branch contains the stable code. Release versions will be tagged on
 The `development` branch contains unstable (but hopefully compilable) code.
 
 Every effort expensive feature (i.e. it needs more than one commit to be developed) should be implemented in a separate branch (e.g. `feature/feature_name`). Once successfully implemented, the branch will be merged into `development` and  it will be deleted.
-When we want to freeze the code, we fork the `development` branch into a new branch named `release/release_version`. No new features are allowed in this branch. 
+When we want to freeze the code, we fork `development` into a new branch named `release/release_version`. No new features are allowed in this branch. 
 When the code is stable, the branch is merged into both `development` and `master`, and `master` is tagged accordingly.
 
 Trivial fixes can be made directly into `development` or `master`, but do remember to propagate the changes to the right places. For more complex issues, again, a new branch must be created (e.g. `fix/fix_name`).
