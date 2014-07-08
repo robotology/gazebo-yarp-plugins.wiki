@@ -1,1 +1,1 @@
-Welcome to the gazebo_yarp_plugins wiki!
+Welcome to the gazebo-yarp-plugins wiki!

@@ -1,7 +1,7 @@
 Note: name proposal are being updated based on feedback.
 
 ## Plugin libraries names
- (defined here: https://github.com/EnricoMingo/gazebo_yarp_plugins/blob/master/CMakeLists.txt ):
+ (defined here: https://github.com/EnricoMingo/gazebo-yarp-plugins/blob/master/CMakeLists.txt ):
  *  yarp_gazebo        -> gazebo_yarp_controlboard
  *  fakebotFTsensor -> gazebo_yarp_forcetorque
  *  fakebotIMUplugin -> gazebo_yarp_imu

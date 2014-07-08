@@ -85,11 +85,11 @@ Testing and moving coman joints
 Position control
 ------------------
 
-Run in another shell: 
+Run in another shell:
 ```
 ./testmotor --robot coman --part test
 ```
-This is a simple_control interface taken from 
+This is a simple_control interface taken from
 http://wiki.icub.org/iCub_documentation/main_2src_2tools_2simpleClient_2main_8cpp_source.html
 
 To get help type:
@@ -167,7 +167,7 @@ Testing and moving coman joints with the robotMotorGui
 ------------------
 You can also use the robotMotorGui for controlling the coman simulation.
 
-You should start the coman simulation with 
+You should start the coman simulation with
 ```
 gazebo coman_parts.world
 ```
@@ -195,7 +195,7 @@ yarpscope --xml FT_yarp_scope.xml
 
 Install iDynTree to do inverse dynamics and kinematics
 ---------------
-https://github.com/robotology/gazebo_yarp_plugins/wiki/Setup-iDynTree
+https://github.com/robotology/gazebo-yarp-plugins/wiki/Setup-iDynTree
 
 
 
