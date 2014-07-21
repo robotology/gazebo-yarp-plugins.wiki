@@ -1,7 +1,7 @@
 <!--
 **Note: this documentation applies only to gazebo-yarp-plugins >= 0.2.0 (i.e. current development branch)**
 -->
-To expose sensors and actuators of your gazebo model as Yarp devices, you should before have an SDF model of your robots.
+To expose sensors and actuators of your gazebo model as Yarp devices, you should before have an URDF/SDF model of your robot.
 
 You can read more about how to create an SDF model (for example converting an URDF model) in [Gazebo documentation](http://gazebosim.org/wiki/Tutorials#Building_a_Robot_With_SDF).
 
