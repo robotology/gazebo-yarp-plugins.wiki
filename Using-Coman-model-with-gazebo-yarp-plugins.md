@@ -31,7 +31,7 @@ So you should have something like this:ls
 
 ...
 
-As an alternative to manually copying the necessary files you can define the environmental variable `$GAZEBO_MODEL_PATH` pointing to `$IIT_COMAN_ROS_PKG_ROOT/coman_gazebo/database' where `$IIT_COMAN_ROS_PKG_ROOT` is the root of your installation.
+As an alternative to manually copying the necessary files you can define the environmental variable `$GAZEBO_MODEL_PATH` pointing to `$IIT_COMAN_ROS_PKG_ROOT/coman_gazebo/database` where `$IIT_COMAN_ROS_PKG_ROOT` is the root of your installation.
 
 Done.
 
