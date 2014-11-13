@@ -15,12 +15,13 @@ Note: we need to fix the use of ROS to get the sdf file
 Another way to get coman sdf without having to use ROS
 -----------------------
 
-Clone the repository github.com/EnricoMingo/iit-coman-ros-pkg
+Clone the repository [https://github.com/EnricoMingo/iit-coman-ros-pkg](https://github.com/EnricoMingo/iit-coman-ros-pkg)
 
 Inside the cloned folder search for coman_gazebo/sdf folder.
 Copy all the folder contents to ~/.gazebo/models/coman_urdf/
 
-So you should have something like this:
+So you should have something like this:ls
+
 
 ~/.gazebo/models/coman_urdf/coman.sdf
 
@@ -29,6 +30,8 @@ So you should have something like this:
 ~/.gazebo/models/coman_urdf/meshes/...
 
 ...
+
+As an alternative to manually copying the necessary files you can define the environmental variable `$GAZEBO_MODEL_PATH` pointing to `$IIT_COMAN_ROS_PKG_ROOT/coman_gazebo/database' where `$IIT_COMAN_ROS_PKG_ROOT` is the root of your installation.
 
 Done.
 
@@ -217,5 +220,4 @@ and check what is the startup configuration. The starting position can be change
   At the moment it is not so easy to change PID gains, we will implement this and other control modes soon.
 
 - Remember to start yarpserver in another shell, otherwise gazebo will run without a working coman interface (we will make gazebo crash in the next versions)
-
 
