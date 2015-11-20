@@ -1,4 +1,4 @@
-This page describe the roadmap for development of depth sensors inside Gazebo Plugins.
+This page describe the roadmap for development of depth sensors inside Gazebo Plugins, namely depthCamera. kinect like device and laser scanner
 
 Steps:
 
