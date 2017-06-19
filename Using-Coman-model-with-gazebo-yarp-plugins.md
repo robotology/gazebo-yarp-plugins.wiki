@@ -1,0 +1,1 @@
+To see how to simulate Coman in Gazebo, please check https://github.com/ADVRHumanoids/iit-coman-ros-pkg . 
